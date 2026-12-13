@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Una noche con SweetDreams · Línea de tiempo del proceso de Design Thinking</title>
+<meta name="claude:search" content="Línea de tiempo interactiva del proyecto SweetDreams que cuenta un proceso de Design Thinking como una noche de sueño, de las 21:00 a las 06:30. Al desplazarse, el cielo cambia de color, un reloj avanza y un hipnograma permite saltar a cada etapa. Estilo oscuro azul noche con acentos ámbar e imágenes 3D de los dispositivos.">
 <meta name="description" content="Línea de tiempo del proyecto SweetDreams: el proceso de Design Thinking contado como una noche de sueño.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27%3E%3Ccircle cx=%2712%27 cy=%2712%27 r=%279%27 fill=%27%230b1120%27 stroke=%27%23f2b46c%27 stroke-width=%272.4%27/%3E%3Cpath d=%27M12 5a7 7 0 1 0 7 7 5.5 5.5 0 0 1-7-7z%27 fill=%27%23eeebe4%27/%3E%3C/svg%3E">
 <style>
@@ -47,6 +48,7 @@ h1,h2,h3{font-weight:800;letter-spacing:-.02em}
 /* Portada */
 .hero{padding-top:140px;padding-bottom:80px}
 .hero-main{display:grid;grid-template-columns:1.7fr 1fr;gap:40px;align-items:center}
+h1 .amber{color:var(--amber)}
 h1{font-size:clamp(44px,6.4vw,92px);line-height:.98;letter-spacing:-.035em}
 .lead{font-size:22px;line-height:1.45;max-width:30ch;margin:22px 0 30px}
 .hero-art{position:relative;aspect-ratio:1;border-radius:50%;background:rgba(185,169,214,.16);display:grid;place-items:center}
@@ -261,7 +263,7 @@ footer .meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;
 <header class="hero wrap" id="inicio">
   <div class="hero-main">
     <div>
-      <h1 class="rv">Una noche con SweetDreams</h1>
+      <h1 class="rv">Una noche con <span class="amber">SweetDreams</span></h1>
       <p class="lead rv" style="--i:1">Nuestro proceso de Design Thinking, contado como una noche de sueño: de las 21:00 a las 06:30.</p>
       <a class="btn rv" style="--i:2" href="#partida">Empezar la noche <svg aria-hidden="true"><use href="#i-down"/></svg></a>
     </div>
