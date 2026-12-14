@@ -2,7 +2,7 @@
 
 Duración estimada: **10 a 12 minutos** (unos 2 minutos por persona).
 Una persona maneja la pantalla y desplaza la página al ritmo de quien habla.
-**[Pantalla]** indica qué debe verse en ese momento.
+Las líneas **En pantalla** indican qué debe verse en ese momento.
 
 | Orden | Integrante | Rol en el equipo | Tramo de la noche |
 | --- | --- | --- | --- |
